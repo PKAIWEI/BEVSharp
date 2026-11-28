@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bevsharp"
+version = "0.1.0"
+description = "Geometry guided height refinement for roadside monocular 3D detection"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+license = "MIT AND Apache-2.0 AND LicenseRef-NVIDIA-LSS AND LicenseRef-RRPN"
+license-files = ["LICENSE", "licenses/*"]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bevsharp", "bevsharp.*"]
+namespaces = false

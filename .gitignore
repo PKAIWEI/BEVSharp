@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+build/
+dist/
+*.so
+
+# Generated data, run artifacts and model weights
+/data/
+/datasets/
+/outputs/
+/runs/
+/work_dirs/
+checkpoints/
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.pkl
+*.onnx
+*.log
+events.out.tfevents.*

@@ -1,0 +1,6 @@
+# DAIR-V2X-I, ResNet-101 at the fine grid resolution
+dataset: dair
+backbone_depth: 101
+bev_cell_size: 0.4
+height_bound: [-2.0, 0.0, 90]
+activation_checkpointing: true
